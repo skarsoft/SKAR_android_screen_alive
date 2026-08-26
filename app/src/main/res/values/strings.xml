@@ -5,4 +5,6 @@
     <string name="grant_permission">Grant permission</string>
     <string name="permission_explanation">Screen Alive needs the \"Modify system settings\" permission to change how long the screen stays on before it locks.</string>
     <string name="tile_hint">Add the Screen Alive tile: pull down twice from the top, tap the pencil/edit icon, then drag Screen Alive into your tiles.</string>
+    <string name="tile_label">Screen Alive</string>
+    <string name="tile_permission_needed">Tap to grant permission</string>
 </resources>
