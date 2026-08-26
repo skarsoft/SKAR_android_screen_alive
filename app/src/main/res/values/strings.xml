@@ -1,3 +1,8 @@
 <resources>
     <string name="app_name">SKAR_android_screen_alive</string>
+    <string name="status_on">Screen stays on: ON</string>
+    <string name="status_off">Screen stays on: OFF</string>
+    <string name="grant_permission">Grant permission</string>
+    <string name="permission_explanation">Screen Alive needs the \"Modify system settings\" permission to change how long the screen stays on before it locks.</string>
+    <string name="tile_hint">Add the Screen Alive tile: pull down twice from the top, tap the pencil/edit icon, then drag Screen Alive into your tiles.</string>
 </resources>
