@@ -3,6 +3,12 @@
 An Android app that keeps the screen from timing out, toggled from a
 Quick Settings tile (pull down from the top of the screen).
 
+## Download
+
+Get `SKAR_android_screen_alive.apk` from the [Releases](../../releases) page and open it on your
+phone. You may need to allow installing apps from your browser or file
+manager.
+
 ## Requirements to build
 
 - Android Studio (Koala or newer), **or** command-line: JDK 17 and the
@@ -23,6 +29,16 @@ Quick Settings tile (pull down from the top of the screen).
 ./gradlew assembleDebug
 ./gradlew installDebug   # with a device/emulator connected
 ```
+
+To build the release APK (`app/build/outputs/apk/release/SKAR_android_screen_alive.apk`):
+
+```bash
+./gradlew assembleRelease
+```
+
+The release APK is signed with the Android debug key, so it installs without
+any extra setup. A copy built on a different computer is signed with that
+computer's debug key and won't install as an update over this one.
 
 ## Run unit tests
 

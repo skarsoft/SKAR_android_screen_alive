@@ -1,4 +1,4 @@
-package com.gointern.skarscreenalive
+package com.skar.screenalive
 
 import android.app.PendingIntent
 import android.content.Intent

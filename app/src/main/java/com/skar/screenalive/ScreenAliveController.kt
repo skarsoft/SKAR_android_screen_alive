@@ -1,4 +1,4 @@
-package com.gointern.skarscreenalive
+package com.skar.screenalive
 
 import android.content.Context
 import android.provider.Settings

@@ -1,4 +1,4 @@
-package com.gointern.skarscreenalive
+package com.skar.screenalive
 
 import org.junit.Assert.assertEquals
 import org.junit.Test

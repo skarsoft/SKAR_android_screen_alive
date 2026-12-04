@@ -1,4 +1,4 @@
-package com.gointern.skarscreenalive
+package com.skar.screenalive
 
 import android.content.Intent
 import android.net.Uri
